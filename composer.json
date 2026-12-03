@@ -1,7 +1,7 @@
 {
     "name": "netgen/ngpush",
-    "description": "Netgen Push provides a simple and effective way to push any kind of content from eZ Publish to various social networks.",
-    "type": "ezpublish-legacy-extension",
+    "description": "Netgen Push provides a simple and effective way to push any kind of content from eZ Publish to various social networks. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -12,5 +12,8 @@
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "community" }
     }
 }

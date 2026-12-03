@@ -6,3 +6,5 @@ This extension implements framework and interface for pushing eZ Publish content
 Currently implemented channels:
 
 Facebook Graph API and OAuth, Twitter REST API and OAuth.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
